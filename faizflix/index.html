@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faiz Flix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html" aria-label="Faiz Flix home">
+    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#ffc247"/><stop offset="1" stop-color="#ff5a36"/></linearGradient></defs><rect width="48" height="48" rx="12" fill="url(#g)"/><path d="M16 11l22 13-22 13z" fill="#0d0f1a"/></svg>
+    <span>Faiz Flix</span></a>
+  <form id="search">
+    <input id="q" placeholder="Search a title, e.g. Nosferatu" aria-label="Movie title">
+    <select id="sort" aria-label="Sort films">
+      <option value="downloads desc">Most downloaded</option>
+      <option value="date desc">Newest first</option>
+      <option value="date asc">Oldest first</option>
+      <option value="titleSorter asc">Title A to Z</option>
+    </select>
+    <button>Search</button>
+  </form>
+</header>
+<div id="hero">
+  <h1 id="heroTitle">Faiz Flix</h1>
+  <p>Classic films to watch and download.</p>
+  <button id="heroPlay" hidden>▶ Watch or download</button>
+</div>
+<div class="picks" id="picks"></div>
+<main>
+  <div id="rows"></div>
+  <p id="status" role="status"></p>
+  <div id="grid"></div>
+  <p><button id="more" hidden>Show more</button></p>
+  <section>
+    <h2>How to download a film</h2>
+    <ol>
+      <li>Search for a title or pick one of the suggestions.</li>
+      <li>Select “Watch or download” to see the film’s details.</li>
+      <li>Choose a file. MP4 plays on most phones and computers.</li>
+    </ol>
+    <h2>About Faiz Flix</h2>
+    <p>Faiz Flix helps you find older films stored at the Internet Archive. Check the file size before downloading, especially on mobile data.</p>
+  </section>
+</main>
+<footer><p>Files are hosted by archive.org. Anyone can upload there, and copyright rules differ by country, so check a film's rights on its page before you download or share it.</p></footer>
+<dialog id="box">
+  <h2 id="title"></h2>
+  <dl id="info"></dl>
+  <p id="desc"></p>
+  <video id="player" controls preload="none"></video>
+  <ul id="files"></ul>
+  <p><a id="page" target="_blank" rel="noopener">Film details and rights</a></p>
+  <button id="close">Close</button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
